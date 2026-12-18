@@ -1,4 +1,4 @@
-import { annualReportLabel, privacyRank } from './states';
+import { annualReportLabel, privacyRank, stateArticle } from './states';
 import { baseline, compareToBaseline, comparisonDetail, formatUSD, getCostEstimate } from './metrics';
 import type { StateRecord } from '../types/state';
 
@@ -42,14 +42,15 @@ const defaultTaxNuance = (state: StateRecord): string =>
 const lowercaseFirst = (value: string): string => value.charAt(0).toLowerCase() + value.slice(1);
 
 export function getSkipIf(state: StateRecord): string {
-  return `these are dealbreakers: ${lowercaseFirst(state.cons[0])}; ${lowercaseFirst(state.cons[1])}.`;
+  return `the following are dealbreakers: ${lowercaseFirst(state.cons[0])}; ${lowercaseFirst(state.cons[1])}.`;
 }
 
 export function getNonResidentNotes(state: StateRecord): NoteItem[] {
+  const article = stateArticle(state);
   return [
     {
       title: 'Domestic vs. foreign qualification',
-      body: `You do not need to live in ${state.name} to own a ${state.name} LLC, but where you operate matters. If your team, office, or customers are in another state, that state may require foreign qualification and its own fees, reports, and registered agent. Form domestically in ${state.name} when the business is genuinely there; otherwise compare the ${state.filingFee} ${state.name} filing cost with your home-state filing and foreign-registration costs.`,
+      body: `You do not need to live in ${state.name} to own ${article} ${state.name} LLC, but where you operate matters. If your team, office, or customers are in another state, that state may require foreign qualification and its own fees, reports, and registered agent. Form domestically in ${state.name} when the business is genuinely there; otherwise compare the ${state.filingFee} ${state.name} filing cost with your home-state filing and foreign-registration costs.`,
     },
     {
       title: 'EIN, ITIN, and tax IDs',
@@ -57,12 +58,13 @@ export function getNonResidentNotes(state: StateRecord): NoteItem[] {
     },
     {
       title: 'Banking and address friction',
-      body: `Banks and fintechs may ask for the formation document, operating agreement, EIN, ownership details, and a verifiable physical address. A registered agent address can work for state filings without satisfying every bank. Budget time for KYC and do not assume that a ${state.name} formation alone unlocks a US bank account.`,
+      body: `Banks and fintechs may ask for the formation document, operating agreement, EIN, ownership details, and a verifiable physical address. A registered agent address can work for state filings without satisfying every bank. Budget time for KYC and do not assume that ${article} ${state.name} formation alone unlocks a US bank account.`,
     },
   ];
 }
 
 export function getComplianceItems(state: StateRecord): NoteItem[] {
+  const article = stateArticle(state);
   const reportArticle = state.annualReportFrequency === 'Annual' ? 'an' : 'a';
   const reportBody =
     state.annualReportFrequency === 'None'
@@ -84,7 +86,7 @@ export function getComplianceItems(state: StateRecord): NoteItem[] {
     },
     {
       title: 'Foreign qualification',
-      body: `If you move, hire, or lease space outside ${state.name}, the other state may require a foreign LLC registration with its own fees, annual reports, and registered agent. Do not treat a ${state.name} LLC as a nationwide passport.`,
+      body: `If you move, hire, or lease space outside ${state.name}, the other state may require a foreign LLC registration with its own fees, annual reports, and registered agent. Do not treat ${article} ${state.name} LLC as a nationwide passport.`,
     },
   ];
 }

@@ -1,37 +1,67 @@
 ---
+import Brand from './Brand.astro';
+import { states } from '../lib/states';
+
 const compareUrl = 'https://foundersllc.online';
+const popularSlugs = ['wyoming', 'delaware', 'new-mexico', 'california', 'texas'];
+const popularStates = popularSlugs
+  .map((slug) => states.find((state) => state.slug === slug))
+  .filter((state): state is NonNullable<typeof state> => Boolean(state));
 ---
 
-<footer class="mt-20 border-t border-line bg-mist/60">
-  <div class="container-page py-10">
-    <div class="grid gap-8 md:grid-cols-[1.5fr_1fr] md:items-start">
-      <div class="max-w-md">
-        <a href="/" class="inline-flex items-center gap-2.5" aria-label="FoundersLLC States home">
-          <span class="flex size-8 items-center justify-center rounded-md bg-navy text-white">
-            <svg viewBox="0 0 24 24" class="size-4" aria-hidden="true">
-              <path d="M5 4h14v4H9v3h8v4H9v5H5V4Z" fill="currentColor"></path>
-            </svg>
-          </span>
-          <span class="font-display text-xl font-semibold tracking-tight text-ink">FoundersLLC States</span>
-        </a>
-        <p class="mt-3 text-sm leading-6 text-slate-600">
-          The 2026 US LLC State Cost &amp; Privacy Directory. Independent research on formation fees,
-          annual reports, privacy, and registered agent rules across all 50 states.
+<footer class="mt-20 border-t border-line bg-slate-50">
+  <div class="container-page py-12 md:py-16">
+    <div class="grid gap-10 lg:grid-cols-[1.5fr_1fr_1fr]">
+      <div class="max-w-sm">
+        <Brand />
+        <p class="mt-4 text-sm leading-relaxed text-slate-500">
+          Independent research on US LLC formation, state filing costs, privacy, and the compliance details founders
+          need before they choose a registered agent.
         </p>
-      </div>
-
-      <div class="md:justify-self-end">
-        <p class="eyebrow text-slate-500">Start here</p>
-        <div class="mt-4 flex flex-col items-start gap-3 text-sm">
-          <a href="/" class="font-medium text-slate-700 transition hover:text-ink">All 50 states</a>
-          <a href={compareUrl} class="font-medium text-slate-700 transition hover:text-ink" rel="noopener">
-            Compare Top LLC Agents →
-          </a>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="pill pill-blue">Editorially independent</span>
+          <span class="pill pill-slate">Updated December 2026</span>
         </div>
       </div>
+
+      <nav aria-label="Directory">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.14em] text-ink">Directory</h2>
+        <ul class="mt-4 space-y-2.5 text-sm text-slate-500">
+          <li><a href="/#directory" class="transition hover:text-ink">All 50 states</a></li>
+          <li><a href="/#methodology" class="transition hover:text-ink">Privacy ratings</a></li>
+          <li><a href="/#directory" class="transition hover:text-ink">Cost estimates</a></li>
+          <li><a href={compareUrl} class="transition hover:text-ink" rel="noopener">Compare top 3 agents</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Popular state guides">
+        <h2 class="text-xs font-semibold uppercase tracking-[0.14em] text-ink">Popular states</h2>
+        <ul class="mt-4 space-y-2.5 text-sm text-slate-500">
+          {
+            popularStates.map((state) => (
+              <li>
+                <a href={`/${state.slug}/`} class="transition hover:text-ink">{state.name} LLC</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
     </div>
 
-    <div class="mt-8 flex flex-col gap-3 border-t border-line pt-6 text-xs leading-5 text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+    <div class="mt-10 rounded-2xl border border-line bg-white p-5 text-xs leading-relaxed text-slate-500 md:mt-12 md:p-6">
+      <p>
+        <strong class="font-semibold text-ink">Legal disclaimer.</strong> FoundersLLC States is an independent comparison and
+        educational directory. We are not a law firm, CPA firm, registered agent, or financial advisory firm, and we do not
+        provide legal, tax, accounting, or investment advice. State fees and rules change frequently; confirm details with
+        the official state agency before filing.
+      </p>
+      <p class="mt-3">
+        <strong class="font-semibold text-ink">Affiliate disclosure.</strong> We may earn a commission when you use links on
+        this site, at no additional cost to you. That does not change the facts or editorial ratings in our state guides.
+      </p>
+    </div>
+
+    <div class="mt-8 flex flex-col items-start justify-between gap-3 border-t border-line pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
       <p>© 2026 FoundersLLC States. Independent directory.</p>
       <p>Fees and rules change. Verify details with the state before filing.</p>
     </div>

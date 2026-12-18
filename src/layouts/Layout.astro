@@ -25,7 +25,7 @@ const canonicalURL = canonical ?? new URL(Astro.url.pathname, siteURL);
     <link rel="canonical" href={canonicalURL} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <meta name="theme-color" content="#14213d" />
+    <meta name="theme-color" content="#fbfcfe" />
     {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow" />}
 
     <meta property="og:type" content="website" />
@@ -46,6 +46,26 @@ const canonicalURL = canonical ?? new URL(Astro.url.pathname, siteURL);
     >
       Skip to content
     </a>
+    <div class="border-b border-line bg-slate-50/80">
+      <div class="container-page flex items-center justify-center gap-2 py-2 text-center">
+        <svg
+          viewBox="0 0 24 24"
+          class="hidden size-3.5 shrink-0 text-accent sm:block"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M12 11v5M12 8h.01"></path>
+        </svg>
+        <p class="text-[11px] leading-snug text-slate-500 sm:text-xs">
+          Independent comparison resource. We may earn a commission when you use our links at no extra cost to you.
+        </p>
+      </div>
+    </div>
     <Header />
     <main id="main" class="flex-1">
       <slot />

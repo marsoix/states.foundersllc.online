@@ -7,19 +7,19 @@ import Layout from '../layouts/Layout.astro';
   description="The page you requested could not be found. Browse the 2026 US LLC State Cost & Privacy Directory."
   noindex
 >
-  <section class="container-page py-20 sm:py-28">
-    <div class="mx-auto max-w-xl text-center">
-      <p class="eyebrow text-accent">404</p>
-      <h1 class="mt-4 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">Page not found</h1>
-      <p class="mt-4 text-base leading-7 text-slate-600">
-        The page you requested does not exist. Head back to the directory to compare LLC costs and privacy across all 50 states.
-      </p>
-      <a
-        href="/"
-        class="mt-8 inline-flex items-center justify-center gap-2 rounded-lg bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-ink"
-      >
-        Browse all states <span aria-hidden="true">→</span>
-      </a>
+  <section class="hero-grid">
+    <div class="container-page py-20 sm:py-28">
+      <div class="card-elevated mx-auto max-w-xl p-8 text-center sm:p-10">
+        <span class="pill pill-blue">404</span>
+        <h1 class="mt-5 text-4xl font-bold tracking-[-0.04em] text-ink sm:text-5xl">Page not found</h1>
+        <p class="mt-4 text-base leading-7 text-slate-500">
+          The page you requested does not exist. Head back to the directory to compare LLC costs and privacy across
+          all 50 states.
+        </p>
+        <a href="/" class="btn btn-primary btn-lg mt-8">
+          Browse all states <span aria-hidden="true">→</span>
+        </a>
+      </div>
     </div>
   </section>
 </Layout>

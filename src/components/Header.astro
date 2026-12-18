@@ -1,28 +1,27 @@
 ---
+import Brand from './Brand.astro';
+
 const compareUrl = 'https://foundersllc.online';
+const navLinks = [
+  { label: 'All states', href: '/#directory' },
+  { label: 'Privacy ratings', href: '/#methodology' },
+];
 ---
 
-<header class="border-b border-line bg-paper/95 backdrop-blur">
-  <div class="container-page flex h-16 items-center justify-between gap-6">
-    <a href="/" class="group flex items-center gap-2.5" aria-label="FoundersLLC States home">
-      <span class="flex size-8 shrink-0 items-center justify-center rounded-md bg-navy text-white">
-        <svg viewBox="0 0 24 24" class="size-4" aria-hidden="true">
-          <path d="M5 4h14v4H9v3h8v4H9v5H5V4Z" fill="currentColor"></path>
-        </svg>
-      </span>
-      <span class="flex items-baseline gap-1.5">
-        <span class="font-display text-xl font-semibold tracking-tight text-ink">FoundersLLC</span>
-        <span class="hidden text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500 sm:inline">States</span>
-      </span>
-    </a>
+<header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
+  <div class="container-page flex h-16 items-center justify-between gap-3 sm:gap-4">
+    <Brand />
 
-    <a
-      href={compareUrl}
-      class="group inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 transition hover:text-ink sm:text-sm"
-      rel="noopener"
-    >
-      <span>Compare Top LLC Agents</span>
-      <span class="transition-transform group-hover:translate-x-0.5" aria-hidden="true">→</span>
-    </a>
+    <nav class="hidden items-center gap-7 md:flex" aria-label="Main navigation">
+      {navLinks.map((link) => <a href={link.href} class="text-sm font-medium text-slate-600 transition hover:text-ink">{link.label}</a>)}
+    </nav>
+
+    <a href={compareUrl} class="btn btn-primary btn-sm px-3 sm:px-3.5" rel="noopener">Compare top 3</a>
+  </div>
+
+  <div class="border-t border-line md:hidden">
+    <nav class="container-page flex h-10 items-center gap-5" aria-label="Mobile navigation">
+      {navLinks.map((link) => <a href={link.href} class="text-xs font-medium text-slate-600 transition hover:text-ink">{link.label}</a>)}
+    </nav>
   </div>
 </header>

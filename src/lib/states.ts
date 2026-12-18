@@ -19,6 +19,10 @@ export const privacyRank: Record<PrivacyLevel, number> = {
   Standard: 4,
 };
 
+export function stateArticle(state: StateRecord): 'a' | 'an' {
+  return /^[AEIOU]/.test(state.name) && state.name !== 'Utah' ? 'an' : 'a';
+}
+
 export function feeNumber(value: string): number {
   const parsed = Number.parseFloat(value.replace(/[^0-9.]/g, ''));
   return Number.isFinite(parsed) ? parsed : 0;

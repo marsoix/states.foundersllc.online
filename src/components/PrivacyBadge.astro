@@ -1,0 +1,24 @@
+---
+import type { PrivacyLevel } from '../types/state';
+
+interface Props {
+  level: PrivacyLevel;
+  label?: string;
+  class?: string;
+}
+
+const { level, label = level, class: className = '' } = Astro.props;
+
+const styles: Record<PrivacyLevel, string> = {
+  Anonymous: 'border-blue-300 bg-blue-600 text-white',
+  High: 'border-blue-200 bg-blue-50 text-blue-700',
+  Moderate: 'border-slate-200 bg-slate-100 text-slate-600',
+  Standard: 'border-slate-200 bg-white text-slate-500',
+};
+---
+
+<span
+  class={`inline-flex items-center rounded-full border px-2.5 py-1 text-[11px] font-semibold leading-none ${styles[level]} ${className}`}
+>
+  {label}
+</span>

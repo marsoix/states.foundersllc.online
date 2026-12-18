@@ -1,0 +1,27 @@
+---
+interface Props {
+  showBadge?: boolean;
+}
+
+const { showBadge = true } = Astro.props;
+---
+
+<a href="/" class="flex items-center gap-2.5 rounded-lg" aria-label="FoundersLLC States home">
+  <svg width="36" height="36" viewBox="0 0 40 40" fill="none" class="shrink-0" aria-hidden="true">
+    <rect width="40" height="40" rx="11" fill="#2563eb"></rect>
+    <path d="M13 30V13.4c0-.8.65-1.4 1.45-1.4H27v5.1h-8.6v3.2h6.7v5h-6.7V30H13Z" fill="#fff"></path>
+    <circle cx="29.5" cy="12.5" r="2.1" fill="#93c5fd"></circle>
+  </svg>
+  <span class="flex items-center gap-2">
+    <span class="text-[1.075rem] font-bold tracking-[-0.035em] text-ink">
+      Founders<span class="text-accent">LLC</span>
+    </span>
+    {
+      showBadge && (
+        <span class="hidden rounded-full border border-line bg-white px-2 py-0.5 text-[9px] font-bold uppercase tracking-[0.16em] text-slate-500 sm:inline-flex">
+          States
+        </span>
+      )
+    }
+  </span>
+</a>
