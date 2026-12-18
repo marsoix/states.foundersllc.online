@@ -1,0 +1,432 @@
+---
+import Layout from '../layouts/Layout.astro';
+import AffiliateBridge from '../components/AffiliateBridge.astro';
+import { annualReportLabel, getRelatedStates, privacyDescriptions, states } from '../lib/states';
+import {
+  baseline,
+  compareToBaseline,
+  comparisonDetail,
+  formatUSD,
+  getCostEstimate,
+} from '../lib/metrics';
+import {
+  getComplianceItems,
+  getDecisionGuide,
+  getNonResidentNotes,
+  getSkipIf,
+} from '../lib/editorial';
+import type { BaselinePosition } from '../lib/metrics';
+import type { PrivacyLevel, StateRecord } from '../types/state';
+
+export function getStaticPaths() {
+  return states.map((state) => ({
+    params: { slug: state.slug },
+    props: { state },
+  }));
+}
+
+interface Props {
+  state: StateRecord;
+}
+
+const { state } = Astro.props;
+const relatedStates = getRelatedStates(state);
+const cost = getCostEstimate(state);
+const skipIf = getSkipIf(state);
+const nonResidentNotes = getNonResidentNotes(state);
+const complianceItems = getComplianceItems(state);
+const decisionGuide = getDecisionGuide(state, relatedStates);
+const relatedComparisons = relatedStates.map((related) => ({
+  state: related,
+  cost: getCostEstimate(related),
+}));
+
+const costCards = [
+  {
+    label: 'Filing fee',
+    value: state.filingFee,
+    detail: `50-state average ${formatUSD(baseline.filing)}`,
+    comparison: compareToBaseline(cost.filing, baseline.filing),
+  },
+  {
+    label: 'Report maintenance',
+    value: `${formatUSD(cost.annualMaintenance)}/yr`,
+    detail: `50-state average ${formatUSD(baseline.annualMaintenance)}/yr`,
+    comparison: compareToBaseline(cost.annualMaintenance, baseline.annualMaintenance),
+  },
+  {
+    label: '3-year estimate',
+    value: formatUSD(cost.threeYear),
+    detail: `${cost.reportsIn3Years} report${cost.reportsIn3Years === 1 ? '' : 's'} · avg ${formatUSD(baseline.threeYear)}`,
+    comparison: compareToBaseline(cost.threeYear, baseline.threeYear),
+  },
+  {
+    label: '5-year estimate',
+    value: formatUSD(cost.fiveYear),
+    detail: `${cost.reportsIn5Years} report${cost.reportsIn5Years === 1 ? '' : 's'} · avg ${formatUSD(baseline.fiveYear)}`,
+    comparison: compareToBaseline(cost.fiveYear, baseline.fiveYear),
+  },
+];
+
+const comparisonStyles: Record<BaselinePosition, string> = {
+  below: 'border-navy/20 bg-navy/5 text-navy',
+  average: 'border-line bg-white text-slate-500',
+  above: 'border-slate-300 bg-slate-100 text-slate-700',
+};
+
+const comparisonArrows: Record<BaselinePosition, string> = {
+  below: '↓',
+  average: '→',
+  above: '↑',
+};
+
+const canonical = `https://states.foundersllc.online/${state.slug}/`;
+const title = `${state.name} LLC Filing Fee & Requirements (2026) | FoundersLLC States`;
+const description = `Forming a ${state.name} LLC costs ${state.filingFee}. Compare ${state.name}'s annual report fee, privacy level, registered agent rules, and state income tax for 2026.`;
+
+const privacyBadge: Record<PrivacyLevel, string> = {
+  Anonymous: 'border-navy bg-navy text-white',
+  High: 'border-navy/30 bg-navy/10 text-navy',
+  Moderate: 'border-slate-300 bg-slate-100 text-slate-700',
+  Standard: 'border-slate-200 bg-white text-slate-500',
+};
+
+const reportSentence =
+  state.annualReportFrequency === 'None'
+    ? 'No annual report is required.'
+    : `The ${state.annualReportFrequency.toLowerCase()} report is ${state.annualReportFee}.`;
+const privacyAnswer = `Privacy is rated ${state.privacyLevel}: ${privacyDescriptions[state.privacyLevel].replace(/\.$/, '').toLowerCase()}. This is ${state.privacyLevel === 'Anonymous' ? 'strong public-record privacy, not guaranteed anonymity' : 'not an anonymity guarantee'}; a registered agent is required, and federal beneficial ownership rules may still collect member information.`;
+
+const faqs = [
+  {
+    question: `How much is a ${state.name} LLC filing fee in 2026?`,
+    answer: `The ${state.name} LLC filing fee is ${state.filingFee}. ${reportSentence} Registered agent service, an operating agreement, and any local licenses are separate costs.`,
+  },
+  {
+    question: `Does ${state.name} require a Registered Agent?`,
+    answer: `Yes. ${state.name} requires an LLC to maintain a registered agent with a physical ${state.name} address who can accept legal service and official notices.`,
+  },
+  {
+    question: `Is a ${state.name} LLC anonymous?`,
+    answer: privacyAnswer,
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faq.answer,
+    },
+  })),
+};
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
+  <section class="border-b border-line">
+    <div class="container-page py-8 sm:py-10">
+      <nav aria-label="Breadcrumb" class="text-xs text-slate-500">
+        <ol class="flex flex-wrap items-center gap-2">
+          <li><a href="/" class="transition hover:text-ink">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a href="/#directory" class="transition hover:text-ink">States</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" class="font-medium text-slate-700">{state.name}</li>
+        </ol>
+      </nav>
+
+      <div class="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_360px] lg:items-start">
+        <div class="max-w-3xl">
+          <p class="eyebrow text-accent">State guide · 2026 edition</p>
+          <h1 class="mt-4 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
+            {state.name} LLC Filing Fee &amp; Requirements
+          </h1>
+          <p class="mt-5 text-base leading-7 text-slate-600">{state.summary}</p>
+
+          <div class="mt-6 flex flex-wrap items-center gap-2">
+            <span class={`inline-flex rounded-full border px-3 py-1 text-xs font-semibold ${privacyBadge[state.privacyLevel]}`}>
+              {state.privacyLevel} privacy
+            </span>
+            <span class="inline-flex rounded-full border border-line bg-white px-3 py-1 text-xs font-medium text-slate-600">
+              Best for {state.bestFor.toLowerCase()}
+            </span>
+            <span class="inline-flex rounded-full border border-line bg-white px-3 py-1 text-xs font-medium text-slate-600">
+              {state.abbreviation}
+            </span>
+          </div>
+        </div>
+
+        <aside class="rounded-2xl border border-line bg-white p-5 sm:p-6" aria-labelledby="key-facts-heading">
+          <div class="flex items-center justify-between gap-4">
+            <h2 id="key-facts-heading" class="eyebrow text-slate-500">Key facts</h2>
+            <span class="text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-400">2026</span>
+          </div>
+          <dl class="mt-4 divide-y divide-line">
+            <div class="flex items-baseline justify-between gap-4 py-3 first:pt-0">
+              <dt class="text-sm text-slate-500">Filing fee</dt>
+              <dd class="text-sm font-semibold text-ink">{state.filingFee}</dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-4 py-3">
+              <dt class="text-sm text-slate-500">Annual report</dt>
+              <dd class="text-right text-sm font-semibold text-ink">{annualReportLabel(state)}</dd>
+            </div>
+            <div class="flex items-center justify-between gap-4 py-3">
+              <dt class="text-sm text-slate-500">Privacy</dt>
+              <dd>
+                <span class={`inline-flex rounded-full border px-2.5 py-1 text-xs font-semibold ${privacyBadge[state.privacyLevel]}`}>
+                  {state.privacyLevel}
+                </span>
+              </dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-4 py-3">
+              <dt class="text-sm text-slate-500">Registered agent</dt>
+              <dd class="text-sm font-semibold text-ink">{state.registeredAgentRequired ? 'Required' : 'Not required'}</dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-4 py-3 last:pb-0">
+              <dt class="text-sm text-slate-500">State income tax</dt>
+              <dd class="text-sm font-semibold text-ink">{state.stateIncomeTax}</dd>
+            </div>
+          </dl>
+          <p class="mt-4 border-t border-line pt-4 text-xs leading-5 text-slate-500">
+            LLCs may also owe franchise, gross receipts, sales, or local taxes. Confirm pass-through treatment with a tax advisor.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="container-page py-12 sm:py-14">
+    <div class="max-w-4xl">
+      <section aria-labelledby="cost-heading">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="eyebrow text-slate-500">Cost outlook</p>
+            <h2 id="cost-heading" class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink">
+              Estimated cost of ownership
+            </h2>
+          </div>
+          <p class="max-w-md text-sm leading-6 text-slate-500">
+            State fees only. Registered agent, taxes, and local licenses are excluded.
+          </p>
+        </div>
+
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          {
+            costCards.map((card) => (
+              <div class="rounded-xl border border-line bg-white p-5">
+                <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">{card.label}</p>
+                <p class="mt-2 font-display text-3xl font-semibold tracking-tight text-ink">{card.value}</p>
+                <p class="mt-1 text-xs leading-5 text-slate-500">{card.detail}</p>
+                <span class={`mt-3 inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[10px] font-semibold ${comparisonStyles[card.comparison.position]}`}>
+                  <span aria-hidden="true">{comparisonArrows[card.comparison.position]}</span>
+                  {card.comparison.label}
+                </span>
+                <p class="mt-2 text-[11px] leading-4 text-slate-400">{comparisonDetail(card.comparison)}</p>
+              </div>
+            ))
+          }
+        </div>
+
+        <div class="mt-4 grid gap-3 rounded-xl border border-line bg-white p-5 sm:grid-cols-2">
+          <div>
+            <p class="eyebrow text-slate-500">Best for</p>
+            <p class="mt-2 text-sm font-medium text-ink">{state.bestFor}</p>
+          </div>
+          <div>
+            <p class="eyebrow text-slate-500">Skip if</p>
+            <p class="mt-2 text-sm leading-6 text-slate-600">{skipIf}</p>
+          </div>
+        </div>
+
+        <p class="mt-4 text-xs leading-5 text-slate-500">
+          Three- and five-year estimates include the one-time filing fee plus recurring reports: annual reports count once per year, biennial reports once every two years, and “None” adds nothing. They exclude registered agent fees, taxes, licenses, and professional services. States with franchise, gross-receipts, or publication requirements can have materially higher all-in costs; see the compliance notes below.
+        </p>
+      </section>
+
+      <section class="mt-12" aria-labelledby="pros-cons-heading">
+        <p class="eyebrow text-slate-500">Tradeoffs</p>
+        <h2 id="pros-cons-heading" class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink">
+          Pros and cons
+        </h2>
+
+        <div class="mt-6 grid gap-5 md:grid-cols-2">
+          <div class="rounded-xl border border-line bg-white p-5">
+            <h3 class="flex items-center gap-2 text-sm font-semibold text-ink">
+              <span class="flex size-6 items-center justify-center rounded-full bg-navy/10 text-xs font-bold text-navy" aria-hidden="true">+</span>
+              Why founders choose it
+            </h3>
+            <ul class="mt-4 space-y-3">
+              {
+                state.pros.map((pro) => (
+                  <li class="flex gap-3 text-sm leading-6 text-slate-600">
+                    <svg viewBox="0 0 20 20" class="mt-1 size-4 shrink-0 text-navy" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="m4 10 4 4 8-8"></path>
+                    </svg>
+                    <span>{pro}</span>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+
+          <div class="rounded-xl border border-line bg-mist/50 p-5">
+            <h3 class="flex items-center gap-2 text-sm font-semibold text-ink">
+              <span class="flex size-6 items-center justify-center rounded-full bg-slate-200 text-xs font-bold text-slate-600" aria-hidden="true">−</span>
+              What to watch
+            </h3>
+            <ul class="mt-4 space-y-3">
+              {
+                state.cons.map((con) => (
+                  <li class="flex gap-3 text-sm leading-6 text-slate-600">
+                    <svg viewBox="0 0 20 20" class="mt-1 size-4 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M5 10h10"></path>
+                    </svg>
+                    <span>{con}</span>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-12" aria-labelledby="steps-heading">
+        <p class="eyebrow text-slate-500">Formation checklist</p>
+        <h2 id="steps-heading" class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink">
+          How to form a {state.name} LLC
+        </h2>
+
+        <ol class="mt-6 space-y-4">
+          {
+            state.steps.map((step, index) => (
+              <li class="flex gap-4 rounded-xl border border-line bg-white p-5">
+                <span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-navy text-sm font-semibold text-white">
+                  {index + 1}
+                </span>
+                <p class="pt-1 text-sm leading-6 text-slate-600">{step}</p>
+              </li>
+            ))
+          }
+        </ol>
+        <p class="mt-4 text-xs leading-5 text-slate-500">
+          General information only, not legal or tax advice. Confirm current forms and fees with the state before filing.
+        </p>
+      </section>
+
+      <section class="mt-12" aria-labelledby="remote-heading">
+        <p class="eyebrow text-slate-500">Remote founders</p>
+        <h2 id="remote-heading" class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink">
+          Non-residents and remote founders
+        </h2>
+
+        <div class="mt-6 space-y-4">
+          {
+            nonResidentNotes.map((note) => (
+              <div class="rounded-xl border border-line bg-white p-5">
+                <h3 class="text-sm font-semibold text-ink">{note.title}</h3>
+                <p class="mt-2 text-sm leading-6 text-slate-600">{note.body}</p>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="mt-12" aria-labelledby="compliance-heading">
+        <p class="eyebrow text-slate-500">Compliance</p>
+        <h2 id="compliance-heading" class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink">
+          Practical compliance and common pitfalls
+        </h2>
+
+        <div class="mt-6 grid gap-4 sm:grid-cols-2">
+          {
+            complianceItems.map((item) => (
+              <div class="rounded-xl border border-line bg-mist/40 p-5">
+                <h3 class="text-sm font-semibold text-ink">{item.title}</h3>
+                <p class="mt-2 text-sm leading-6 text-slate-600">{item.body}</p>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="mt-12" aria-labelledby="privacy-heading">
+        <p class="eyebrow text-slate-500">Privacy snapshot</p>
+        <h2 id="privacy-heading" class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink">
+          What {state.name} privacy means
+        </h2>
+        <div class="mt-6 rounded-xl border border-line bg-mist/50 p-5 sm:p-6">
+          <p class="text-sm leading-6 text-slate-600">{privacyDescriptions[state.privacyLevel]}</p>
+          <p class="mt-3 text-sm leading-6 text-slate-600">
+            No US state guarantees complete anonymity. A registered agent is required, and federal beneficial ownership rules may require ownership disclosures regardless of the state you choose.
+          </p>
+        </div>
+      </section>
+
+      <section class="mt-12" aria-labelledby="faq-heading">
+        <p class="eyebrow text-slate-500">Common questions</p>
+        <h2 id="faq-heading" class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink">
+          {state.name} LLC FAQ
+        </h2>
+
+        <div class="mt-6 divide-y divide-line rounded-xl border border-line bg-white">
+          {
+            faqs.map((faq, index) => (
+              <details class="group p-5" open={index === 0}>
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-ink">
+                  {faq.question}
+                  <span class="text-lg leading-none text-slate-400 transition group-open:rotate-45" aria-hidden="true">+</span>
+                </summary>
+                <p class="mt-3 max-w-3xl text-sm leading-6 text-slate-600">{faq.answer}</p>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="mt-12" aria-labelledby="related-heading">
+        <p class="eyebrow text-slate-500">Keep comparing</p>
+        <h2 id="related-heading" class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink">
+          Related states
+        </h2>
+        <p class="mt-3 max-w-2xl text-sm leading-6 text-slate-500">
+          The closest alternatives by privacy, tax profile, and reporting rhythm.
+        </p>
+
+        <div class="mt-6 grid gap-4 sm:grid-cols-3">
+          {
+            relatedComparisons.map(({ state: related, cost: relatedCost }) => (
+              <a
+                href={`/${related.slug}/`}
+                class="group flex flex-col rounded-xl border border-line bg-white p-5 transition hover:border-navy/30 hover:bg-mist/30"
+              >
+                <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-slate-400">{related.abbreviation}</span>
+                <h3 class="mt-2 font-display text-lg font-semibold text-ink group-hover:underline">{related.name}</h3>
+                <p class="mt-2 text-xs leading-5 text-slate-500">{related.bestFor}</p>
+                <div class="mt-3 flex items-center justify-between gap-2 border-t border-line pt-3 text-[11px]">
+                  <span class="text-slate-500">{related.privacyLevel} privacy</span>
+                  <span class="font-semibold text-ink">{formatUSD(relatedCost.fiveYear)} / 5 yr</span>
+                </div>
+                <span class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-navy">
+                  View guide <span aria-hidden="true">→</span>
+                </span>
+              </a>
+            ))
+          }
+        </div>
+
+        <div class="mt-5 rounded-xl border border-line bg-mist/40 p-5">
+          <p class="eyebrow text-slate-500">Decision guide</p>
+          <p class="mt-2 text-sm leading-6 text-slate-600">{decisionGuide}</p>
+        </div>
+      </section>
+
+      <AffiliateBridge stateName={state.name} />
+    </div>
+  </div>
+</Layout>

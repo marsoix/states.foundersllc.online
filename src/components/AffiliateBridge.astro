@@ -1,0 +1,30 @@
+---
+interface Props {
+  stateName: string;
+}
+
+const { stateName } = Astro.props;
+const compareUrl = 'https://foundersllc.online';
+---
+
+<section aria-labelledby="agent-bridge-title" class="mt-12 overflow-hidden rounded-2xl border border-line bg-white">
+  <div class="grid gap-6 p-6 sm:p-8 md:grid-cols-[1fr_auto] md:items-center">
+    <div class="max-w-2xl">
+      <p class="eyebrow text-accent">Registered agent</p>
+      <h2 id="agent-bridge-title" class="mt-3 font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+        Form your {stateName} LLC with our top-rated agent
+      </h2>
+      <p class="mt-2 text-sm leading-6 text-slate-600">
+        Compare registered agent services with transparent pricing and no obligation.
+      </p>
+    </div>
+    <a
+      href={compareUrl}
+      class="inline-flex items-center justify-center gap-2 rounded-lg bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-ink"
+      rel="sponsored noopener"
+    >
+      Compare Top LLC Agents
+      <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>

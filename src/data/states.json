@@ -1,0 +1,1402 @@
+[
+  {
+    "slug": "alabama",
+    "name": "Alabama",
+    "abbreviation": "AL",
+    "filingFee": "$200",
+    "annualReportFee": "$50",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Local businesses and manufacturers",
+    "summary": "Alabama charges $200 to file LLC articles and requires an annual report with a minimum $50 business privilege tax. The state offers a large local market and a straightforward filing process, but privacy is only moderate. It is a solid fit for founders building a physical or service business in the South.",
+    "pros": [
+      "Large local market and established business base",
+      "Straightforward Secretary of State filing",
+      "Useful for manufacturing, logistics, and service companies"
+    ],
+    "cons": [
+      "Higher upfront filing fee than many states",
+      "Annual report and privilege tax add ongoing cost"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Alabama LLC name and check it with the Alabama business filing office.",
+      "Appoint a registered agent with a physical Alabama address to receive legal notices.",
+      "File articles of organization and pay the $200 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($50)."
+    ]
+  },
+  {
+    "slug": "alaska",
+    "name": "Alaska",
+    "abbreviation": "AK",
+    "filingFee": "$250",
+    "annualReportFee": "$100",
+    "annualReportFrequency": "Biennial",
+    "privacyLevel": "High",
+    "stateIncomeTax": "0%",
+    "bestFor": "Privacy-first founders",
+    "summary": "Alaska requires a $250 filing fee and a $100 biennial report, so formation costs are higher than average. The state has no personal income tax and offers strong privacy in public filings. It suits founders who value privacy and can absorb the higher upfront cost.",
+    "pros": [
+      "No state personal income tax",
+      "Strong privacy protections",
+      "Biennial report reduces annual paperwork"
+    ],
+    "cons": [
+      "High $250 filing fee",
+      "Small local market and remote logistics"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Alaska LLC name and check it with the Alaska business filing office.",
+      "Appoint a registered agent with a physical Alaska address to receive legal notices.",
+      "File articles of organization and pay the $250 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the biennial report ($100)."
+    ]
+  },
+  {
+    "slug": "arizona",
+    "name": "Arizona",
+    "abbreviation": "AZ",
+    "filingFee": "$50",
+    "annualReportFee": "$0",
+    "annualReportFrequency": "None",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low-cost, fast formation",
+    "summary": "Arizona keeps LLC formation simple with a $50 filing fee and no annual report. The state has a moderate privacy rating and a growing business climate. It is a practical choice for founders who want low upfront cost and minimal ongoing paperwork.",
+    "pros": [
+      "Low $50 filing fee",
+      "No annual report required",
+      "Fast, business-friendly environment"
+    ],
+    "cons": [
+      "Moderate privacy in public records",
+      "State income tax applies to pass-through profits"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Arizona LLC name and check it with the Arizona business filing office.",
+      "Appoint a registered agent with a physical Arizona address to receive legal notices.",
+      "File articles of organization and pay the $50 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and keep your Arizona registered agent current. No annual report is required."
+    ]
+  },
+  {
+    "slug": "arkansas",
+    "name": "Arkansas",
+    "abbreviation": "AR",
+    "filingFee": "$45",
+    "annualReportFee": "$150",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low upfront cost",
+    "summary": "Arkansas offers a low $45 online filing fee, followed by a $150 annual franchise tax report. Privacy is moderate and the state taxes business income. It can be a cost-effective home for local service and retail companies.",
+    "pros": [
+      "Low initial filing fee",
+      "Central location and affordable operations",
+      "Straightforward online filing"
+    ],
+    "cons": [
+      "Annual franchise tax is relatively high",
+      "Moderate privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Arkansas LLC name and check it with the Arkansas business filing office.",
+      "Appoint a registered agent with a physical Arkansas address to receive legal notices.",
+      "File articles of organization and pay the $45 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($150)."
+    ]
+  },
+  {
+    "slug": "california",
+    "name": "California",
+    "abbreviation": "CA",
+    "filingFee": "$70",
+    "annualReportFee": "$20",
+    "annualReportFrequency": "Biennial",
+    "privacyLevel": "Standard",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Venture capital and large markets",
+    "summary": "California charges $70 to file LLC articles and a $20 Statement of Information every two years, but the $800 annual franchise tax dominates the cost picture. Privacy is standard and the market is enormous. It is best for founders who need California customers, talent, or investors and can support the ongoing expense.",
+    "pros": [
+      "Largest consumer and talent market in the US",
+      "Deep venture capital and startup ecosystem",
+      "Strong professional services network"
+    ],
+    "cons": [
+      "$800 annual franchise tax plus other fees",
+      "Limited privacy and complex compliance"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available California LLC name and check it with the California business filing office.",
+      "Appoint a registered agent with a physical California address to receive legal notices.",
+      "File articles of organization and pay the $70 state filing fee. The $70 state filing fee does not include California's $800 annual franchise tax, which is due every year.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the biennial report ($20)."
+    ]
+  },
+  {
+    "slug": "colorado",
+    "name": "Colorado",
+    "abbreviation": "CO",
+    "filingFee": "$50",
+    "annualReportFee": "$25",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Fast, affordable formation",
+    "summary": "Colorado combines a $50 filing fee with a $25 annual periodic report. Privacy is moderate and the state has a fast-growing business community. It is a balanced choice for founders who want low costs and a modern, accessible market.",
+    "pros": [
+      "Low $50 filing fee",
+      "Affordable $25 annual report",
+      "Strong startup and outdoor-industry base"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Colorado LLC name and check it with the Colorado business filing office.",
+      "Appoint a registered agent with a physical Colorado address to receive legal notices.",
+      "File articles of organization and pay the $50 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($25)."
+    ]
+  },
+  {
+    "slug": "connecticut",
+    "name": "Connecticut",
+    "abbreviation": "CT",
+    "filingFee": "$120",
+    "annualReportFee": "$80",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Northeast market access",
+    "summary": "Connecticut charges $120 to form an LLC and $80 for the annual report. Privacy is moderate, and the state offers access to the dense Northeast market. It fits founders who need a New England presence and can handle moderate ongoing costs.",
+    "pros": [
+      "Access to the Northeast corridor",
+      "Established professional services",
+      "Clear annual report process"
+    ],
+    "cons": [
+      "Moderate filing and annual fees",
+      "Higher operating costs than many states"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Connecticut LLC name and check it with the Connecticut business filing office.",
+      "Appoint a registered agent with a physical Connecticut address to receive legal notices.",
+      "File articles of organization and pay the $120 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($80)."
+    ]
+  },
+  {
+    "slug": "delaware",
+    "name": "Delaware",
+    "abbreviation": "DE",
+    "filingFee": "$110",
+    "annualReportFee": "$300",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Investor-ready startups",
+    "summary": "Delaware charges $110 to file LLC articles and a $300 annual LLC tax. Its courts and corporate law are familiar to investors, and privacy is rated high. It remains the default choice for venture-backed startups that expect institutional financing.",
+    "pros": [
+      "Investor and attorney familiarity",
+      "Flexible LLC and corporate law",
+      "High privacy in public filings"
+    ],
+    "cons": [
+      "$300 annual LLC tax",
+      "Requires a Delaware registered agent"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Delaware LLC name and check it with the Delaware business filing office.",
+      "Appoint a registered agent with a physical Delaware address to receive legal notices.",
+      "File articles of organization and pay the $110 state filing fee. Delaware's $300 annual LLC tax is due by June 1 each year.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($300)."
+    ]
+  },
+  {
+    "slug": "florida",
+    "name": "Florida",
+    "abbreviation": "FL",
+    "filingFee": "$125",
+    "annualReportFee": "$138.75",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Standard",
+    "stateIncomeTax": "0%",
+    "bestFor": "No state income tax",
+    "summary": "Florida charges $125 to form an LLC and $138.75 for the annual report. The state has no personal income tax, but privacy is standard and member details can appear in filings. It is a strong fit for founders targeting the large Florida market or seeking a no-income-tax home base.",
+    "pros": [
+      "No state personal income tax",
+      "Large and growing consumer market",
+      "Strong tourism, real estate, and service sectors"
+    ],
+    "cons": [
+      "Annual report fee is relatively high",
+      "Standard privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Florida LLC name and check it with the Florida business filing office.",
+      "Appoint a registered agent with a physical Florida address to receive legal notices.",
+      "File articles of organization and pay the $125 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($138.75)."
+    ]
+  },
+  {
+    "slug": "georgia",
+    "name": "Georgia",
+    "abbreviation": "GA",
+    "filingFee": "$100",
+    "annualReportFee": "$50",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Southeast growth",
+    "summary": "Georgia requires a $100 filing fee and a $50 annual registration. Privacy is moderate and the state has a large, diversified economy. It works well for founders who want a Southeast presence at a reasonable cost.",
+    "pros": [
+      "Moderate $100 filing fee",
+      "Affordable annual registration",
+      "Large Southeast business market"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Georgia LLC name and check it with the Georgia business filing office.",
+      "Appoint a registered agent with a physical Georgia address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($50)."
+    ]
+  },
+  {
+    "slug": "hawaii",
+    "name": "Hawaii",
+    "abbreviation": "HI",
+    "filingFee": "$50",
+    "annualReportFee": "$15",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low filing fee",
+    "summary": "Hawaii charges $50 to form an LLC and $15 for the annual report. Privacy is moderate, and the state income tax applies. The low fees make it attractive for local businesses, though the island market and logistics are distinctive.",
+    "pros": [
+      "Low $50 filing fee",
+      "Low $15 annual report fee",
+      "Strong tourism and hospitality sector"
+    ],
+    "cons": [
+      "Island logistics and high operating costs",
+      "Moderate privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Hawaii LLC name and check it with the Hawaii business filing office.",
+      "Appoint a registered agent with a physical Hawaii address to receive legal notices.",
+      "File articles of organization and pay the $50 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($15)."
+    ]
+  },
+  {
+    "slug": "idaho",
+    "name": "Idaho",
+    "abbreviation": "ID",
+    "filingFee": "$100",
+    "annualReportFee": "$0",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Privacy and low ongoing cost",
+    "summary": "Idaho has a $100 filing fee and requires an annual report at no fee. Privacy is strong and the state has a growing business community. It is a good fit for founders who want low ongoing cost and a Mountain West base.",
+    "pros": [
+      "Annual report has no fee",
+      "Strong privacy protections",
+      "Growing Mountain West market"
+    ],
+    "cons": [
+      "Moderate $100 filing fee",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Idaho LLC name and check it with the Idaho business filing office.",
+      "Appoint a registered agent with a physical Idaho address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($0)."
+    ]
+  },
+  {
+    "slug": "illinois",
+    "name": "Illinois",
+    "abbreviation": "IL",
+    "filingFee": "$150",
+    "annualReportFee": "$75",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Chicago and Midwest market",
+    "summary": "Illinois charges $150 to form an LLC and $75 for the annual report. Privacy is moderate, and Chicago anchors a large Midwest market. It suits founders who need Illinois customers, talent, or logistics and can manage higher fees.",
+    "pros": [
+      "Access to Chicago and the Midwest",
+      "Deep talent and logistics network",
+      "Established professional services"
+    ],
+    "cons": [
+      "Higher $150 filing fee",
+      "Annual report and moderate privacy"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Illinois LLC name and check it with the Illinois business filing office.",
+      "Appoint a registered agent with a physical Illinois address to receive legal notices.",
+      "File articles of organization and pay the $150 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($75)."
+    ]
+  },
+  {
+    "slug": "indiana",
+    "name": "Indiana",
+    "abbreviation": "IN",
+    "filingFee": "$95",
+    "annualReportFee": "$50",
+    "annualReportFrequency": "Biennial",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Central location and logistics",
+    "summary": "Indiana requires a $95 filing fee and a $50 business entity report every two years. Privacy is moderate and the state is centrally located for logistics. It is a practical choice for distribution, manufacturing, and service businesses.",
+    "pros": [
+      "Central US location",
+      "Biennial report reduces paperwork",
+      "Strong logistics and manufacturing base"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Indiana LLC name and check it with the Indiana business filing office.",
+      "Appoint a registered agent with a physical Indiana address to receive legal notices.",
+      "File articles of organization and pay the $95 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the biennial report ($50)."
+    ]
+  },
+  {
+    "slug": "iowa",
+    "name": "Iowa",
+    "abbreviation": "IA",
+    "filingFee": "$50",
+    "annualReportFee": "$30",
+    "annualReportFrequency": "Biennial",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low formation cost",
+    "summary": "Iowa offers a $50 filing fee and a $30 biennial report. Privacy is moderate, and the state has an affordable business environment. It fits founders who want low costs and a central agricultural and manufacturing market.",
+    "pros": [
+      "Low $50 filing fee",
+      "Low-cost biennial report",
+      "Affordable operating environment"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "Smaller market than coastal states"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Iowa LLC name and check it with the Iowa business filing office.",
+      "Appoint a registered agent with a physical Iowa address to receive legal notices.",
+      "File articles of organization and pay the $50 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the biennial report ($30)."
+    ]
+  },
+  {
+    "slug": "kansas",
+    "name": "Kansas",
+    "abbreviation": "KS",
+    "filingFee": "$165",
+    "annualReportFee": "$50",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Agriculture and manufacturing",
+    "summary": "Kansas charges $165 to form an LLC and $50 for the annual report. Privacy is moderate and the state taxes business income. It can work for agriculture, manufacturing, and local service companies that need a central US presence.",
+    "pros": [
+      "Central location",
+      "Established agriculture and manufacturing base",
+      "Clear annual report process"
+    ],
+    "cons": [
+      "Higher $165 filing fee",
+      "Moderate privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Kansas LLC name and check it with the Kansas business filing office.",
+      "Appoint a registered agent with a physical Kansas address to receive legal notices.",
+      "File articles of organization and pay the $165 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($50)."
+    ]
+  },
+  {
+    "slug": "kentucky",
+    "name": "Kentucky",
+    "abbreviation": "KY",
+    "filingFee": "$40",
+    "annualReportFee": "$15",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low-cost formation",
+    "summary": "Kentucky has a $40 filing fee and a $15 annual report. Privacy is moderate, and the state offers a low-cost entry point. It is a sensible choice for local businesses and founders testing an idea without a large upfront outlay.",
+    "pros": [
+      "Very low $40 filing fee",
+      "Low $15 annual report",
+      "Affordable local market"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Kentucky LLC name and check it with the Kentucky business filing office.",
+      "Appoint a registered agent with a physical Kentucky address to receive legal notices.",
+      "File articles of organization and pay the $40 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($15)."
+    ]
+  },
+  {
+    "slug": "louisiana",
+    "name": "Louisiana",
+    "abbreviation": "LA",
+    "filingFee": "$100",
+    "annualReportFee": "$35",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Energy and hospitality",
+    "summary": "Louisiana charges $100 to form an LLC and $35 for the annual report. Privacy is moderate, and the state has a distinctive energy and hospitality economy. It suits founders who need a Louisiana presence and can manage annual compliance.",
+    "pros": [
+      "Moderate $100 filing fee",
+      "Low $35 annual report",
+      "Strong energy and hospitality sectors"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Louisiana LLC name and check it with the Louisiana business filing office.",
+      "Appoint a registered agent with a physical Louisiana address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($35)."
+    ]
+  },
+  {
+    "slug": "maine",
+    "name": "Maine",
+    "abbreviation": "ME",
+    "filingFee": "$175",
+    "annualReportFee": "$85",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "New England base",
+    "summary": "Maine requires a $175 filing fee and an $85 annual report. Privacy is moderate and the state offers a small, high-trust business environment. It fits founders who want a New England base and can absorb higher ongoing costs.",
+    "pros": [
+      "Distinct New England brand",
+      "Straightforward annual report",
+      "Supportive small-business culture"
+    ],
+    "cons": [
+      "High filing and annual fees",
+      "Limited privacy and a small market"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Maine LLC name and check it with the Maine business filing office.",
+      "Appoint a registered agent with a physical Maine address to receive legal notices.",
+      "File articles of organization and pay the $175 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($85)."
+    ]
+  },
+  {
+    "slug": "maryland",
+    "name": "Maryland",
+    "abbreviation": "MD",
+    "filingFee": "$100",
+    "annualReportFee": "$300",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Government contracting",
+    "summary": "Maryland charges $100 to form an LLC and $300 for the annual report. Privacy is moderate, and the state is strong for government contracting and professional services. It suits founders who need proximity to federal agencies and can plan for the higher annual fee.",
+    "pros": [
+      "Access to federal agencies and contractors",
+      "Strong professional services",
+      "Moderate $100 filing fee"
+    ],
+    "cons": [
+      "$300 annual report fee",
+      "Moderate privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Maryland LLC name and check it with the Maryland business filing office.",
+      "Appoint a registered agent with a physical Maryland address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($300)."
+    ]
+  },
+  {
+    "slug": "massachusetts",
+    "name": "Massachusetts",
+    "abbreviation": "MA",
+    "filingFee": "$500",
+    "annualReportFee": "$500",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Tech and biotech",
+    "summary": "Massachusetts has a $500 filing fee and a $500 annual report. Privacy is moderate, and the state offers deep tech, biotech, and academic networks. It is best for founders who need that ecosystem and can support premium costs.",
+    "pros": [
+      "Leading tech, biotech, and academic ecosystem",
+      "Strong venture capital presence",
+      "Dense professional talent pool"
+    ],
+    "cons": [
+      "High $500 filing and annual fees",
+      "Moderate privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Massachusetts LLC name and check it with the Massachusetts business filing office.",
+      "Appoint a registered agent with a physical Massachusetts address to receive legal notices.",
+      "File articles of organization and pay the $500 state filing fee. Massachusetts charges $500 for both formation and the annual report.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($500)."
+    ]
+  },
+  {
+    "slug": "michigan",
+    "name": "Michigan",
+    "abbreviation": "MI",
+    "filingFee": "$50",
+    "annualReportFee": "$25",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Manufacturing and low fees",
+    "summary": "Michigan charges $50 to form an LLC and $25 for the annual statement. Privacy is moderate, and the state has a strong manufacturing and engineering base. It is a low-cost option for founders building in the Midwest.",
+    "pros": [
+      "Low $50 filing fee",
+      "Affordable $25 annual statement",
+      "Manufacturing and engineering strength"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Michigan LLC name and check it with the Michigan business filing office.",
+      "Appoint a registered agent with a physical Michigan address to receive legal notices.",
+      "File articles of organization and pay the $50 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($25)."
+    ]
+  },
+  {
+    "slug": "minnesota",
+    "name": "Minnesota",
+    "abbreviation": "MN",
+    "filingFee": "$135",
+    "annualReportFee": "$0",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Privacy and Upper Midwest",
+    "summary": "Minnesota requires a $135 filing fee and an annual renewal with no fee. Privacy is strong and the state has a well-educated workforce. It fits founders who value privacy and a stable Upper Midwest market.",
+    "pros": [
+      "No-fee annual renewal",
+      "Strong privacy protections",
+      "Educated workforce and stable market"
+    ],
+    "cons": [
+      "Moderate $135 filing fee",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Minnesota LLC name and check it with the Minnesota business filing office.",
+      "Appoint a registered agent with a physical Minnesota address to receive legal notices.",
+      "File articles of organization and pay the $135 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($0)."
+    ]
+  },
+  {
+    "slug": "mississippi",
+    "name": "Mississippi",
+    "abbreviation": "MS",
+    "filingFee": "$50",
+    "annualReportFee": "$0",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low-cost formation",
+    "summary": "Mississippi offers a $50 filing fee and an annual report with no fee. Privacy is moderate and operating costs are low. It is a practical choice for local businesses and founders who want minimal ongoing expense.",
+    "pros": [
+      "Low $50 filing fee",
+      "No-fee annual report",
+      "Low operating costs"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "Smaller market than larger states"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Mississippi LLC name and check it with the Mississippi business filing office.",
+      "Appoint a registered agent with a physical Mississippi address to receive legal notices.",
+      "File articles of organization and pay the $50 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($0)."
+    ]
+  },
+  {
+    "slug": "missouri",
+    "name": "Missouri",
+    "abbreviation": "MO",
+    "filingFee": "$50",
+    "annualReportFee": "$0",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Central US operations",
+    "summary": "Missouri charges $50 to form an LLC and requires an annual report with no fee. Privacy is moderate and the state sits at the center of the country. It suits founders who want low costs and a central US location.",
+    "pros": [
+      "Low $50 filing fee",
+      "No-fee annual report",
+      "Central US location"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Missouri LLC name and check it with the Missouri business filing office.",
+      "Appoint a registered agent with a physical Missouri address to receive legal notices.",
+      "File articles of organization and pay the $50 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($0)."
+    ]
+  },
+  {
+    "slug": "montana",
+    "name": "Montana",
+    "abbreviation": "MT",
+    "filingFee": "$35",
+    "annualReportFee": "$20",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Privacy and low filing fee",
+    "summary": "Montana has a $35 filing fee and a $20 annual report. Privacy is strong and the state offers a small, independent business culture. It is an affordable choice for founders who value privacy and a Mountain West presence.",
+    "pros": [
+      "Low $35 filing fee",
+      "Low $20 annual report",
+      "Strong privacy protections"
+    ],
+    "cons": [
+      "Small local market",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Montana LLC name and check it with the Montana business filing office.",
+      "Appoint a registered agent with a physical Montana address to receive legal notices.",
+      "File articles of organization and pay the $35 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($20)."
+    ]
+  },
+  {
+    "slug": "nebraska",
+    "name": "Nebraska",
+    "abbreviation": "NE",
+    "filingFee": "$100",
+    "annualReportFee": "$10",
+    "annualReportFrequency": "Biennial",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Agriculture and central location",
+    "summary": "Nebraska charges $100 to form an LLC and a $10 biennial report. Privacy is moderate, and the state has a stable agricultural and logistics base. It fits founders who want a central location and low ongoing cost.",
+    "pros": [
+      "Low-cost biennial report",
+      "Central location",
+      "Agriculture and logistics strength"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Nebraska LLC name and check it with the Nebraska business filing office.",
+      "Appoint a registered agent with a physical Nebraska address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the biennial report ($10)."
+    ]
+  },
+  {
+    "slug": "nevada",
+    "name": "Nevada",
+    "abbreviation": "NV",
+    "filingFee": "$75",
+    "annualReportFee": "$350",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "0%",
+    "bestFor": "Privacy and no income tax",
+    "summary": "Nevada charges $75 for LLC articles, but the initial list and state business license bring first-year costs to roughly $425. Privacy is high and there is no personal income tax. It suits founders who prioritize privacy and can plan for the higher ongoing fees.",
+    "pros": [
+      "No state personal income tax",
+      "Strong privacy protections",
+      "Business-friendly legal environment"
+    ],
+    "cons": [
+      "Initial list and license fees push first-year cost to about $425",
+      "Annual list and license fees total about $350"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Nevada LLC name and check it with the Nevada business filing office.",
+      "Appoint a registered agent with a physical Nevada address to receive legal notices.",
+      "File articles of organization and pay the $75 state filing fee. Nevada's $75 articles fee is separate from the initial list and state business license, which push first-year cost to roughly $425.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($350)."
+    ]
+  },
+  {
+    "slug": "new-hampshire",
+    "name": "New Hampshire",
+    "abbreviation": "NH",
+    "filingFee": "$100",
+    "annualReportFee": "$100",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "0%",
+    "bestFor": "Privacy and no income tax",
+    "summary": "New Hampshire requires a $100 filing fee and a $100 annual report. Privacy is strong and there is no state personal income tax. It is a good fit for founders who want a low-tax New England base.",
+    "pros": [
+      "No state personal income tax",
+      "Strong privacy protections",
+      "Moderate $100 filing fee"
+    ],
+    "cons": [
+      "$100 annual report fee",
+      "Small local market"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available New Hampshire LLC name and check it with the New Hampshire business filing office.",
+      "Appoint a registered agent with a physical New Hampshire address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($100)."
+    ]
+  },
+  {
+    "slug": "new-jersey",
+    "name": "New Jersey",
+    "abbreviation": "NJ",
+    "filingFee": "$125",
+    "annualReportFee": "$75",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Northeast market",
+    "summary": "New Jersey charges $125 to form an LLC and $75 for the annual report. Privacy is moderate, and the state offers access to the New York metro area. It suits founders who need a Northeast presence with a straightforward filing process.",
+    "pros": [
+      "Access to the New York metro market",
+      "Moderate filing and annual fees",
+      "Dense professional talent pool"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "Higher operating costs than many states"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available New Jersey LLC name and check it with the New Jersey business filing office.",
+      "Appoint a registered agent with a physical New Jersey address to receive legal notices.",
+      "File articles of organization and pay the $125 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($75)."
+    ]
+  },
+  {
+    "slug": "new-mexico",
+    "name": "New Mexico",
+    "abbreviation": "NM",
+    "filingFee": "$50",
+    "annualReportFee": "$0",
+    "annualReportFrequency": "None",
+    "privacyLevel": "Anonymous",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Privacy and low fees",
+    "summary": "New Mexico offers a $50 filing fee and no annual report. Privacy is rated anonymous because member names are not required in the public formation record. It is one of the most privacy-friendly low-cost options, though no LLC is truly anonymous and beneficial ownership rules still apply.",
+    "pros": [
+      "Low $50 filing fee",
+      "No annual report",
+      "Strong member privacy in public filings"
+    ],
+    "cons": [
+      "No anonymity guarantee under federal ownership rules",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available New Mexico LLC name and check it with the New Mexico business filing office.",
+      "Appoint a registered agent with a physical New Mexico address to receive legal notices.",
+      "File articles of organization and pay the $50 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and keep your New Mexico registered agent current. No annual report is required."
+    ]
+  },
+  {
+    "slug": "new-york",
+    "name": "New York",
+    "abbreviation": "NY",
+    "filingFee": "$200",
+    "annualReportFee": "$9",
+    "annualReportFrequency": "Biennial",
+    "privacyLevel": "Standard",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Media, finance, and talent",
+    "summary": "New York charges $200 to form an LLC and a $9 biennial statement. Privacy is standard, and many counties require newspaper publication of the formation. The state offers unmatched media, finance, and talent networks, but founders should budget for publication costs.",
+    "pros": [
+      "Access to finance, media, and talent",
+      "Biennial statement is inexpensive",
+      "Strong professional services"
+    ],
+    "cons": [
+      "$200 filing fee plus newspaper publication costs",
+      "Limited privacy in a high-disclosure state"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available New York LLC name and check it with the New York business filing office.",
+      "Appoint a registered agent with a physical New York address to receive legal notices.",
+      "File articles of organization and pay the $200 state filing fee. Budget for the newspaper publication requirement that applies in many New York counties.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the biennial report ($9)."
+    ]
+  },
+  {
+    "slug": "north-carolina",
+    "name": "North Carolina",
+    "abbreviation": "NC",
+    "filingFee": "$125",
+    "annualReportFee": "$200",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Research Triangle",
+    "summary": "North Carolina requires a $125 filing fee and a $200 annual report. Privacy is moderate, and the Research Triangle is a strong draw for technology and life sciences. It fits founders who need that ecosystem and can plan for the annual fee.",
+    "pros": [
+      "Research Triangle tech and life sciences",
+      "Strong universities and talent",
+      "Moderate $125 filing fee"
+    ],
+    "cons": [
+      "$200 annual report fee",
+      "Moderate privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available North Carolina LLC name and check it with the North Carolina business filing office.",
+      "Appoint a registered agent with a physical North Carolina address to receive legal notices.",
+      "File articles of organization and pay the $125 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($200)."
+    ]
+  },
+  {
+    "slug": "north-dakota",
+    "name": "North Dakota",
+    "abbreviation": "ND",
+    "filingFee": "$135",
+    "annualReportFee": "$50",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Privacy and low operating cost",
+    "summary": "North Dakota charges $135 to form an LLC and $50 for the annual report. Privacy is strong and the state has a stable, low-cost business environment. It is a practical choice for founders who want privacy and a central northern location.",
+    "pros": [
+      "Strong privacy protections",
+      "Low operating costs",
+      "Straightforward annual report"
+    ],
+    "cons": [
+      "Moderate $135 filing fee",
+      "Small local market"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available North Dakota LLC name and check it with the North Dakota business filing office.",
+      "Appoint a registered agent with a physical North Dakota address to receive legal notices.",
+      "File articles of organization and pay the $135 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($50)."
+    ]
+  },
+  {
+    "slug": "ohio",
+    "name": "Ohio",
+    "abbreviation": "OH",
+    "filingFee": "$99",
+    "annualReportFee": "$0",
+    "annualReportFrequency": "None",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low-cost formation",
+    "summary": "Ohio offers a $99 filing fee and no annual report. Privacy is moderate, and the state has a large, diversified economy. It is a low-maintenance option for founders who want a Midwest presence without ongoing report fees.",
+    "pros": [
+      "$99 filing fee",
+      "No annual report",
+      "Large, diversified Midwest market"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Ohio LLC name and check it with the Ohio business filing office.",
+      "Appoint a registered agent with a physical Ohio address to receive legal notices.",
+      "File articles of organization and pay the $99 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and keep your Ohio registered agent current. No annual report is required."
+    ]
+  },
+  {
+    "slug": "oklahoma",
+    "name": "Oklahoma",
+    "abbreviation": "OK",
+    "filingFee": "$100",
+    "annualReportFee": "$25",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Energy and low fees",
+    "summary": "Oklahoma charges $100 to form an LLC and $25 for the annual certificate. Privacy is moderate, and the state has an energy-heavy but diversifying economy. It suits founders who want low fees and a central southern location.",
+    "pros": [
+      "Moderate $100 filing fee",
+      "Low $25 annual certificate",
+      "Energy and logistics base"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Oklahoma LLC name and check it with the Oklahoma business filing office.",
+      "Appoint a registered agent with a physical Oklahoma address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($25)."
+    ]
+  },
+  {
+    "slug": "oregon",
+    "name": "Oregon",
+    "abbreviation": "OR",
+    "filingFee": "$100",
+    "annualReportFee": "$100",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Privacy and West Coast access",
+    "summary": "Oregon requires a $100 filing fee and a $100 annual report. Privacy is strong and the state has a distinctive West Coast business culture. It fits founders who value privacy and want a Pacific Northwest presence.",
+    "pros": [
+      "Strong privacy protections",
+      "Moderate $100 filing fee",
+      "Distinct Pacific Northwest brand"
+    ],
+    "cons": [
+      "$100 annual report fee",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Oregon LLC name and check it with the Oregon business filing office.",
+      "Appoint a registered agent with a physical Oregon address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($100)."
+    ]
+  },
+  {
+    "slug": "pennsylvania",
+    "name": "Pennsylvania",
+    "abbreviation": "PA",
+    "filingFee": "$125",
+    "annualReportFee": "$7",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Northeast market",
+    "summary": "Pennsylvania charges $125 to form an LLC and a $7 annual report. Privacy is moderate, and the state offers a large Northeast market. The low annual fee makes it attractive for founders who can manage the initial filing cost.",
+    "pros": [
+      "Low $7 annual report",
+      "Large Northeast market",
+      "Established professional services"
+    ],
+    "cons": [
+      "Moderate $125 filing fee",
+      "Moderate privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Pennsylvania LLC name and check it with the Pennsylvania business filing office.",
+      "Appoint a registered agent with a physical Pennsylvania address to receive legal notices.",
+      "File articles of organization and pay the $125 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($7)."
+    ]
+  },
+  {
+    "slug": "rhode-island",
+    "name": "Rhode Island",
+    "abbreviation": "RI",
+    "filingFee": "$150",
+    "annualReportFee": "$50",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Small-state market",
+    "summary": "Rhode Island requires a $150 filing fee and a $50 annual report. Privacy is moderate, and the state offers a compact New England market. It suits founders who want a Rhode Island presence and can handle moderate costs.",
+    "pros": [
+      "Compact, accessible market",
+      "Straightforward annual report",
+      "New England business network"
+    ],
+    "cons": [
+      "Higher $150 filing fee",
+      "Moderate privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Rhode Island LLC name and check it with the Rhode Island business filing office.",
+      "Appoint a registered agent with a physical Rhode Island address to receive legal notices.",
+      "File articles of organization and pay the $150 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($50)."
+    ]
+  },
+  {
+    "slug": "south-carolina",
+    "name": "South Carolina",
+    "abbreviation": "SC",
+    "filingFee": "$110",
+    "annualReportFee": "$0",
+    "annualReportFrequency": "None",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low ongoing cost",
+    "summary": "South Carolina offers a $110 filing fee and no annual report. Privacy is moderate, and the state has a growing Southeast economy. It is a low-maintenance choice for founders who want a coastal and manufacturing-friendly base.",
+    "pros": [
+      "$110 filing fee",
+      "No annual report",
+      "Growing Southeast market"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available South Carolina LLC name and check it with the South Carolina business filing office.",
+      "Appoint a registered agent with a physical South Carolina address to receive legal notices.",
+      "File articles of organization and pay the $110 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and keep your South Carolina registered agent current. No annual report is required."
+    ]
+  },
+  {
+    "slug": "south-dakota",
+    "name": "South Dakota",
+    "abbreviation": "SD",
+    "filingFee": "$150",
+    "annualReportFee": "$50",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "0%",
+    "bestFor": "No income tax and privacy",
+    "summary": "South Dakota charges $150 to form an LLC and $50 for the annual report. Privacy is strong and there is no state personal income tax. It suits founders who want a low-tax, privacy-friendly home base with a small-state footprint.",
+    "pros": [
+      "No state personal income tax",
+      "Strong privacy protections",
+      "Business-friendly environment"
+    ],
+    "cons": [
+      "Higher $150 filing fee",
+      "Small local market"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available South Dakota LLC name and check it with the South Dakota business filing office.",
+      "Appoint a registered agent with a physical South Dakota address to receive legal notices.",
+      "File articles of organization and pay the $150 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($50)."
+    ]
+  },
+  {
+    "slug": "tennessee",
+    "name": "Tennessee",
+    "abbreviation": "TN",
+    "filingFee": "$300",
+    "annualReportFee": "$300",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "0%",
+    "bestFor": "No income tax and central location",
+    "summary": "Tennessee requires a $300 filing fee and a $300 minimum annual report. There is no personal income tax, but franchise and excise taxes can still apply. It fits founders who want a no-income-tax state and a central location, provided they plan for the higher state fees.",
+    "pros": [
+      "No state personal income tax",
+      "Central location and logistics",
+      "Business-friendly reputation"
+    ],
+    "cons": [
+      "High $300 filing and annual minimum",
+      "Franchise and excise taxes may apply"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Tennessee LLC name and check it with the Tennessee business filing office.",
+      "Appoint a registered agent with a physical Tennessee address to receive legal notices.",
+      "File articles of organization and pay the $300 state filing fee. Tennessee's annual report carries a $300 minimum and may include franchise and excise tax.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($300)."
+    ]
+  },
+  {
+    "slug": "texas",
+    "name": "Texas",
+    "abbreviation": "TX",
+    "filingFee": "$300",
+    "annualReportFee": "$0",
+    "annualReportFrequency": "None",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "0%",
+    "bestFor": "No income tax and large market",
+    "summary": "Texas charges $300 to form an LLC and has no annual report, though a public information report is filed with the franchise tax return. Privacy is moderate and there is no personal income tax. It is a strong fit for founders targeting the large Texas market.",
+    "pros": [
+      "No state personal income tax",
+      "No annual report fee",
+      "Large, fast-growing market"
+    ],
+    "cons": [
+      "High $300 filing fee",
+      "Moderate privacy protections"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Texas LLC name and check it with the Texas business filing office.",
+      "Appoint a registered agent with a physical Texas address to receive legal notices.",
+      "File articles of organization and pay the $300 state filing fee. A public information report is filed with the franchise tax return, even though there is no annual report fee.",
+      "Adopt an operating agreement, obtain an EIN, and keep your Texas registered agent current. No annual report is required."
+    ]
+  },
+  {
+    "slug": "utah",
+    "name": "Utah",
+    "abbreviation": "UT",
+    "filingFee": "$70",
+    "annualReportFee": "$18",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low filing fee and growth",
+    "summary": "Utah offers a $70 filing fee and an $18 annual report. Privacy is strong and the state has a fast-growing technology and outdoor economy. It is a low-cost option for founders who want a Mountain West base.",
+    "pros": [
+      "Low $70 filing fee",
+      "Low $18 annual report",
+      "Strong privacy protections"
+    ],
+    "cons": [
+      "State income tax applies",
+      "Smaller market than coastal hubs"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Utah LLC name and check it with the Utah business filing office.",
+      "Appoint a registered agent with a physical Utah address to receive legal notices.",
+      "File articles of organization and pay the $70 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($18)."
+    ]
+  },
+  {
+    "slug": "vermont",
+    "name": "Vermont",
+    "abbreviation": "VT",
+    "filingFee": "$125",
+    "annualReportFee": "$35",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Privacy and small business",
+    "summary": "Vermont requires a $125 filing fee and a $35 annual report. Privacy is strong and the state has a distinctive small-business character. It fits founders who value privacy and a low-density New England market.",
+    "pros": [
+      "Strong privacy protections",
+      "Low $35 annual report",
+      "Distinctive small-business brand"
+    ],
+    "cons": [
+      "Moderate $125 filing fee",
+      "Small local market"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Vermont LLC name and check it with the Vermont business filing office.",
+      "Appoint a registered agent with a physical Vermont address to receive legal notices.",
+      "File articles of organization and pay the $125 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($35)."
+    ]
+  },
+  {
+    "slug": "virginia",
+    "name": "Virginia",
+    "abbreviation": "VA",
+    "filingFee": "$100",
+    "annualReportFee": "$50",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Government contracting",
+    "summary": "Virginia charges $100 to form an LLC and a $50 annual registration fee. Privacy is moderate, and the state is a hub for government contracting and professional services. It suits founders who need proximity to federal and state institutions.",
+    "pros": [
+      "Moderate $100 filing fee",
+      "Government contracting hub",
+      "Strong professional services"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "Annual registration fee applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Virginia LLC name and check it with the Virginia business filing office.",
+      "Appoint a registered agent with a physical Virginia address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($50)."
+    ]
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "abbreviation": "WA",
+    "filingFee": "$200",
+    "annualReportFee": "$60",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "0%",
+    "bestFor": "Tech and no income tax",
+    "summary": "Washington requires a $200 filing fee and a $60 annual report. There is no personal income tax, but the business and occupation tax applies to gross receipts. Privacy is moderate, and the state is a strong fit for technology and trade.",
+    "pros": [
+      "No state personal income tax",
+      "Strong technology and trade economy",
+      "Moderate annual report fee"
+    ],
+    "cons": [
+      "High $200 filing fee",
+      "Business and occupation tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Washington LLC name and check it with the Washington business filing office.",
+      "Appoint a registered agent with a physical Washington address to receive legal notices.",
+      "File articles of organization and pay the $200 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($60)."
+    ]
+  },
+  {
+    "slug": "west-virginia",
+    "name": "West Virginia",
+    "abbreviation": "WV",
+    "filingFee": "$100",
+    "annualReportFee": "$25",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Moderate",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Low-cost formation",
+    "summary": "West Virginia offers a $100 filing fee and a $25 annual report. Privacy is moderate and operating costs are relatively low. It is a practical choice for local businesses and founders who want a low-cost Appalachian base.",
+    "pros": [
+      "Moderate $100 filing fee",
+      "Low $25 annual report",
+      "Low operating costs"
+    ],
+    "cons": [
+      "Moderate privacy protections",
+      "Smaller local market"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available West Virginia LLC name and check it with the West Virginia business filing office.",
+      "Appoint a registered agent with a physical West Virginia address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($25)."
+    ]
+  },
+  {
+    "slug": "wisconsin",
+    "name": "Wisconsin",
+    "abbreviation": "WI",
+    "filingFee": "$130",
+    "annualReportFee": "$25",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "High",
+    "stateIncomeTax": "Yes",
+    "bestFor": "Privacy and Midwest market",
+    "summary": "Wisconsin charges $130 to form an LLC and $25 for the annual report. Privacy is strong and the state has a stable manufacturing and agriculture base. It fits founders who want a Midwest presence with low ongoing fees.",
+    "pros": [
+      "Strong privacy protections",
+      "Low $25 annual report",
+      "Manufacturing and agriculture base"
+    ],
+    "cons": [
+      "Moderate $130 filing fee",
+      "State income tax applies"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Wisconsin LLC name and check it with the Wisconsin business filing office.",
+      "Appoint a registered agent with a physical Wisconsin address to receive legal notices.",
+      "File articles of organization and pay the $130 state filing fee.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($25)."
+    ]
+  },
+  {
+    "slug": "wyoming",
+    "name": "Wyoming",
+    "abbreviation": "WY",
+    "filingFee": "$100",
+    "annualReportFee": "$60",
+    "annualReportFrequency": "Annual",
+    "privacyLevel": "Anonymous",
+    "stateIncomeTax": "0%",
+    "bestFor": "Privacy and low fees",
+    "summary": "Wyoming charges $100 to form an LLC and $60 for the annual report. It combines strong member privacy with no state income tax, making it a benchmark for privacy-first founders. A registered agent is still required, and federal beneficial ownership rules mean no LLC is truly anonymous.",
+    "pros": [
+      "No state personal income tax",
+      "Strong member privacy",
+      "Low $100 filing fee"
+    ],
+    "cons": [
+      "$60 annual report fee",
+      "Requires a Wyoming registered agent"
+    ],
+    "registeredAgentRequired": true,
+    "steps": [
+      "Choose an available Wyoming LLC name and check it with the Wyoming business filing office.",
+      "Appoint a registered agent with a physical Wyoming address to receive legal notices.",
+      "File articles of organization and pay the $100 state filing fee. Wyoming requires a registered agent with a physical Wyoming address.",
+      "Adopt an operating agreement, obtain an EIN, and calendar the annual report ($60)."
+    ]
+  }
+]

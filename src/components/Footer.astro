@@ -1,0 +1,39 @@
+---
+const compareUrl = 'https://foundersllc.online';
+---
+
+<footer class="mt-20 border-t border-line bg-mist/60">
+  <div class="container-page py-10">
+    <div class="grid gap-8 md:grid-cols-[1.5fr_1fr] md:items-start">
+      <div class="max-w-md">
+        <a href="/" class="inline-flex items-center gap-2.5" aria-label="FoundersLLC States home">
+          <span class="flex size-8 items-center justify-center rounded-md bg-navy text-white">
+            <svg viewBox="0 0 24 24" class="size-4" aria-hidden="true">
+              <path d="M5 4h14v4H9v3h8v4H9v5H5V4Z" fill="currentColor"></path>
+            </svg>
+          </span>
+          <span class="font-display text-xl font-semibold tracking-tight text-ink">FoundersLLC States</span>
+        </a>
+        <p class="mt-3 text-sm leading-6 text-slate-600">
+          The 2026 US LLC State Cost &amp; Privacy Directory. Independent research on formation fees,
+          annual reports, privacy, and registered agent rules across all 50 states.
+        </p>
+      </div>
+
+      <div class="md:justify-self-end">
+        <p class="eyebrow text-slate-500">Start here</p>
+        <div class="mt-4 flex flex-col items-start gap-3 text-sm">
+          <a href="/" class="font-medium text-slate-700 transition hover:text-ink">All 50 states</a>
+          <a href={compareUrl} class="font-medium text-slate-700 transition hover:text-ink" rel="noopener">
+            Compare Top LLC Agents →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8 flex flex-col gap-3 border-t border-line pt-6 text-xs leading-5 text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 FoundersLLC States. Independent directory.</p>
+      <p>Fees and rules change. Verify details with the state before filing.</p>
+    </div>
+  </div>
+</footer>

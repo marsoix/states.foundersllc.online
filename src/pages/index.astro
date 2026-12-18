@@ -1,0 +1,355 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { annualReportLabel, feeNumber, privacyDescriptions, privacyLevels, privacyRank, states } from '../lib/states';
+import type { PrivacyLevel } from '../types/state';
+
+const title = '2026 US LLC State Cost & Privacy Directory | FoundersLLC States';
+const description =
+  'Compare LLC filing fees, annual report costs, privacy levels, and registered agent rules across all 50 US states. Independent 2026 directory for founders.';
+const canonical = 'https://states.foundersllc.online/';
+
+const privacyBadge: Record<PrivacyLevel, string> = {
+  Anonymous: 'border-navy bg-navy text-white',
+  High: 'border-navy/30 bg-navy/10 text-navy',
+  Moderate: 'border-slate-300 bg-slate-100 text-slate-700',
+  Standard: 'border-slate-200 bg-white text-slate-500',
+};
+
+const homeSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'FoundersLLC States',
+  url: canonical,
+  description,
+  publisher: {
+    '@type': 'Organization',
+    name: 'FoundersLLC States',
+  },
+};
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(homeSchema)} />
+
+  <section class="border-b border-line">
+    <div class="container-page py-14 sm:py-20">
+      <div class="max-w-3xl">
+        <p class="eyebrow text-accent">2026 edition · 50 states</p>
+        <h1 class="mt-5 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl lg:text-6xl">
+          US LLC State Cost &amp; Privacy Directory
+        </h1>
+        <p class="mt-5 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg">
+          Compare filing fees, annual reports, privacy, and registered agent rules across all 50 states.
+          Clear editorial summaries for founders choosing where to form.
+        </p>
+      </div>
+
+      <dl class="mt-10 grid max-w-2xl grid-cols-3 gap-4 border-t border-line pt-6">
+        <div>
+          <dt class="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">States covered</dt>
+          <dd class="mt-1 font-display text-2xl font-semibold text-ink">50</dd>
+        </div>
+        <div>
+          <dt class="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">Privacy tiers</dt>
+          <dd class="mt-1 font-display text-2xl font-semibold text-ink">4</dd>
+        </div>
+        <div>
+          <dt class="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">Edition</dt>
+          <dd class="mt-1 font-display text-2xl font-semibold text-ink">2026</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="container-page py-10 sm:py-14" aria-labelledby="directory-heading">
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <p class="eyebrow text-slate-500">Compare states</p>
+        <h2 id="directory-heading" class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+          The directory
+        </h2>
+      </div>
+      <p class="max-w-md text-sm leading-6 text-slate-500">
+        Privacy ratings reflect public filing exposure, not legal anonymity.
+      </p>
+    </div>
+
+    <div class="mt-6 rounded-xl border border-line bg-white p-4 sm:p-5">
+      <div class="grid gap-4 md:grid-cols-[1fr_220px_auto] md:items-end">
+        <div>
+          <label for="state-search" class="block text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">
+            Search state
+          </label>
+          <div class="relative mt-2">
+            <svg
+              viewBox="0 0 24 24"
+              class="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-slate-400"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5"></path>
+            </svg>
+            <input
+              id="state-search"
+              type="search"
+              placeholder="Search by state name…"
+              autocomplete="off"
+              class="w-full rounded-lg border border-line bg-paper py-2.5 pl-10 pr-4 text-sm text-ink placeholder:text-slate-400 focus:border-navy focus:outline-none focus:ring-2 focus:ring-navy/10"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="privacy-filter" class="block text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">
+            Privacy level
+          </label>
+          <select
+            id="privacy-filter"
+            class="mt-2 w-full rounded-lg border border-line bg-paper px-3 py-2.5 text-sm text-ink focus:border-navy focus:outline-none focus:ring-2 focus:ring-navy/10"
+          >
+            <option value="all">All privacy levels</option>
+            {privacyLevels.map((level) => <option value={level}>{level}</option>)}
+          </select>
+        </div>
+
+        <div class="flex items-center justify-between gap-4 md:pb-1">
+          <label class="flex cursor-pointer items-center gap-2 text-sm text-slate-700">
+            <input
+              id="no-report-filter"
+              type="checkbox"
+              class="size-4 rounded border-line text-navy focus:ring-navy"
+            />
+            No annual report
+          </label>
+          <button
+            id="reset-filters"
+            type="button"
+            class="text-xs font-semibold text-slate-500 underline-offset-4 hover:text-ink hover:underline"
+          >
+            Reset
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-4 flex items-center justify-between gap-4 border-t border-line pt-4 text-xs text-slate-500">
+        <p id="result-count" aria-live="polite">Showing 50 of 50 states</p>
+        <p class="hidden sm:block">Click a column heading to sort.</p>
+      </div>
+    </div>
+
+    <div class="mt-6 overflow-x-auto rounded-xl border border-line bg-white">
+      <table class="w-full min-w-[760px] text-left text-sm">
+        <thead class="bg-mist/70 text-[11px] uppercase tracking-[0.12em] text-slate-500">
+          <tr>
+            <th scope="col" class="px-4 py-3 font-semibold" data-sort-header="name" aria-sort="ascending">
+              <button type="button" class="inline-flex items-center gap-1.5 hover:text-ink" data-sort="name">
+                State <span class="sort-indicator text-slate-400" aria-hidden="true">↑</span>
+              </button>
+            </th>
+            <th scope="col" class="px-4 py-3 font-semibold" data-sort-header="filing" aria-sort="none">
+              <button type="button" class="inline-flex items-center gap-1.5 hover:text-ink" data-sort="filing">
+                Filing fee <span class="sort-indicator text-slate-400" aria-hidden="true">↕</span>
+              </button>
+            </th>
+            <th scope="col" class="px-4 py-3 font-semibold" data-sort-header="annual" aria-sort="none">
+              <button type="button" class="inline-flex items-center gap-1.5 hover:text-ink" data-sort="annual">
+                Annual report <span class="sort-indicator text-slate-400" aria-hidden="true">↕</span>
+              </button>
+            </th>
+            <th scope="col" class="px-4 py-3 font-semibold" data-sort-header="privacy" aria-sort="none">
+              <button type="button" class="inline-flex items-center gap-1.5 hover:text-ink" data-sort="privacy">
+                Privacy <span class="sort-indicator text-slate-400" aria-hidden="true">↕</span>
+              </button>
+            </th>
+            <th scope="col" class="hidden px-4 py-3 font-semibold lg:table-cell">Best for</th>
+            <th scope="col" class="px-4 py-3 text-right font-semibold">
+              <span class="sr-only">Guide</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody id="states-table-body" class="divide-y divide-line">
+          {
+            states.map((state) => (
+              <tr
+                class="group transition hover:bg-mist/40"
+                data-state={state.name.toLowerCase()}
+                data-name={state.name}
+                data-privacy={state.privacyLevel}
+                data-no-report={state.annualReportFrequency === 'None' ? 'true' : 'false'}
+                data-filing={feeNumber(state.filingFee)}
+                data-annual={feeNumber(state.annualReportFee)}
+                data-privacy-rank={privacyRank[state.privacyLevel]}
+              >
+                <th scope="row" class="px-4 py-4 font-medium text-ink">
+                  <a href={`/${state.slug}/`} class="flex items-center gap-3">
+                    <span class="flex size-8 shrink-0 items-center justify-center rounded-md border border-line bg-paper text-[10px] font-bold tracking-wider text-slate-500">
+                      {state.abbreviation}
+                    </span>
+                    <span class="min-w-0">
+                      <span class="block">{state.name}</span>
+                      <span class="mt-0.5 block text-xs font-normal text-slate-500 lg:hidden">{state.bestFor}</span>
+                    </span>
+                  </a>
+                </th>
+                <td class="px-4 py-4 text-slate-700">{state.filingFee}</td>
+                <td class="px-4 py-4 text-slate-700">{annualReportLabel(state)}</td>
+                <td class="px-4 py-4">
+                  <span class={`inline-flex rounded-full border px-2.5 py-1 text-xs font-semibold ${privacyBadge[state.privacyLevel]}`}>
+                    {state.privacyLevel}
+                  </span>
+                </td>
+                <td class="hidden px-4 py-4 text-slate-600 lg:table-cell">{state.bestFor}</td>
+                <td class="px-4 py-4 text-right">
+                  <a href={`/${state.slug}/`} class="inline-flex items-center gap-1 text-xs font-semibold text-navy hover:underline">
+                    View guide <span aria-hidden="true">→</span>
+                  </a>
+                </td>
+              </tr>
+            ))
+          }
+          <tr id="empty-state" class="hidden">
+            <td colspan="6" class="px-4 py-16 text-center">
+              <p class="font-display text-xl font-semibold text-ink">No states match those filters.</p>
+              <p class="mt-2 text-sm text-slate-500">Try a different state name or reset the directory.</p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-4 grid gap-3 text-xs leading-5 text-slate-500 sm:grid-cols-2 lg:grid-cols-4">
+      {
+        privacyLevels.map((level) => (
+          <div class="flex items-start gap-2">
+            <span class={`mt-0.5 inline-flex shrink-0 rounded-full border px-2 py-0.5 text-[10px] font-semibold ${privacyBadge[level]}`}>
+              {level}
+            </span>
+            <span>{privacyDescriptions[level]}</span>
+          </div>
+        ))
+      }
+    </div>
+    <p class="mt-4 max-w-3xl text-xs leading-5 text-slate-500">
+      Filing fees are state-level amounts. Registered agent service, operating agreements, local licenses, and taxes are separate. Verify current rules with the state before filing.
+    </p>
+  </section>
+
+  <section class="container-page pb-4">
+    <div class="rounded-2xl border border-line bg-navy px-6 py-8 text-white sm:px-10 sm:py-10">
+      <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <div class="max-w-2xl">
+          <p class="eyebrow text-slate-300">Ready to file?</p>
+          <h2 class="mt-3 font-display text-2xl font-semibold tracking-tight sm:text-3xl">
+            Compare top-rated LLC agents before you choose a state.
+          </h2>
+          <p class="mt-2 text-sm leading-6 text-slate-300">
+            Transparent pricing, registered agent service, and formation support in one place.
+          </p>
+        </div>
+        <a
+          href="https://foundersllc.online"
+          class="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-navy transition hover:bg-slate-100"
+          rel="noopener"
+        >
+          Visit FoundersLLC <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const searchInput = document.querySelector('#state-search') as HTMLInputElement | null;
+    const privacyFilter = document.querySelector('#privacy-filter') as HTMLSelectElement | null;
+    const noReportFilter = document.querySelector('#no-report-filter') as HTMLInputElement | null;
+    const resetButton = document.querySelector('#reset-filters') as HTMLButtonElement | null;
+    const resultCount = document.querySelector('#result-count') as HTMLElement | null;
+    const tableBody = document.querySelector('#states-table-body') as HTMLElement | null;
+    const emptyState = document.querySelector('#empty-state') as HTMLElement | null;
+    const sortButtons = Array.from(document.querySelectorAll('[data-sort]')) as HTMLButtonElement[];
+
+    if (searchInput && privacyFilter && noReportFilter && resetButton && resultCount && tableBody && emptyState) {
+      const rows = Array.from(tableBody.querySelectorAll('tr[data-state]')) as HTMLTableRowElement[];
+      let sortKey = 'name';
+      let sortDirection = 1;
+
+      const compareRows = (a: HTMLTableRowElement, b: HTMLTableRowElement) => {
+        let result = 0;
+
+        if (sortKey === 'name') {
+          result = (a.dataset.name ?? '').localeCompare(b.dataset.name ?? '');
+        } else if (sortKey === 'filing') {
+          result = Number(a.dataset.filing) - Number(b.dataset.filing);
+        } else if (sortKey === 'annual') {
+          result = Number(a.dataset.annual) - Number(b.dataset.annual);
+        } else if (sortKey === 'privacy') {
+          result = Number(a.dataset.privacyRank) - Number(b.dataset.privacyRank);
+        }
+
+        if (result === 0) result = (a.dataset.name ?? '').localeCompare(b.dataset.name ?? '');
+        return result * sortDirection;
+      };
+
+      const update = () => {
+        const query = searchInput.value.trim().toLowerCase();
+        const privacy = privacyFilter.value;
+        const noReportOnly = noReportFilter.checked;
+        let visible = 0;
+
+        rows.forEach((row) => {
+          const matchesQuery = !query || (row.dataset.state ?? '').includes(query);
+          const matchesPrivacy = privacy === 'all' || row.dataset.privacy === privacy;
+          const matchesReport = !noReportOnly || row.dataset.noReport === 'true';
+          const show = matchesQuery && matchesPrivacy && matchesReport;
+
+          row.classList.toggle('hidden', !show);
+          if (show) visible += 1;
+        });
+
+        [...rows].sort(compareRows).forEach((row) => tableBody.insertBefore(row, emptyState));
+        emptyState.classList.toggle('hidden', visible !== 0);
+        resultCount.textContent = `Showing ${visible} of ${rows.length} states`;
+
+        sortButtons.forEach((button) => {
+          const indicator = button.querySelector('.sort-indicator');
+          const header = button.closest('[data-sort-header]');
+          const active = button.dataset.sort === sortKey;
+
+          if (indicator) indicator.textContent = active ? (sortDirection === 1 ? '↑' : '↓') : '↕';
+          if (header) header.setAttribute('aria-sort', active ? (sortDirection === 1 ? 'ascending' : 'descending') : 'none');
+        });
+      };
+
+      searchInput.addEventListener('input', update);
+      privacyFilter.addEventListener('change', update);
+      noReportFilter.addEventListener('change', update);
+
+      resetButton.addEventListener('click', () => {
+        searchInput.value = '';
+        privacyFilter.value = 'all';
+        noReportFilter.checked = false;
+        sortKey = 'name';
+        sortDirection = 1;
+        update();
+        searchInput.focus();
+      });
+
+      sortButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+          const key = button.dataset.sort ?? 'name';
+          if (sortKey === key) {
+            sortDirection *= -1;
+          } else {
+            sortKey = key;
+            sortDirection = 1;
+          }
+          update();
+        });
+      });
+
+      update();
+    }
+  </script>
+</Layout>

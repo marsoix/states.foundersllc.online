@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://states.foundersllc.online/sitemap-index.xml
